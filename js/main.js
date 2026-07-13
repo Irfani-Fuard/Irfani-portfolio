@@ -406,8 +406,8 @@
     if (!form || !note) return;
 
     const RECIPIENT_EMAIL = 'idtfvr@gmail.com';
-    const CSRF_ENDPOINT = 'php/csrf.php';
-    const SEND_ENDPOINT = 'php/send-mail.php';
+    const CSRF_ENDPOINT = '/api/csrf';
+    const SEND_ENDPOINT = '/api/send-mail';
 
     const submitBtn = document.getElementById('contactSubmitBtn');
     const csrfInput = document.getElementById('csrfToken');
