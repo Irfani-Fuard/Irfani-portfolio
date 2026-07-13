@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0d15"/>
+      <stop offset="100%" stop-color="#08080d"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="url(#bg)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- monogram: F and I built from simple geometric strokes -->
+  <g>
+    <!-- F -->
+    <path d="M20 18 H33 V23.5 H25.5 V29 H32 V34.2 H25.5 V46 H20 Z" fill="url(#brand)"/>
+    <!-- I with dot accent as the cyan node -->
+    <rect x="37.5" y="18" width="5.6" height="28" rx="1.5" fill="url(#brand)"/>
+    <circle cx="40.3" cy="12.5" r="3.4" fill="#06b6d4"/>
+  </g>
+</svg>

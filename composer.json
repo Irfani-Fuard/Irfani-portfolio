@@ -1,0 +1,9 @@
+{
+    "name": "fathimairfani/portfolio-contact-form",
+    "description": "Backend for the portfolio contact form (PHPMailer + SMTP).",
+    "type": "project",
+    "require": {
+        "php": ">=8.0",
+        "phpmailer/phpmailer": "^6.9"
+    }
+}
